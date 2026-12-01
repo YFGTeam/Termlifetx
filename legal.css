@@ -1,0 +1,108 @@
+/* Buy Term, Texas: shared styles for the legal pages (privacy, terms, do-not-call, 404).
+   Tokens copied from index.html so these pages match the main site. Edit here, not per page. */
+:root{
+  color-scheme:light;
+  --paper:#F8F4EA;--paper-2:#EFE8D8;--card:#FFFDF8;--sunk:#E4DBC6;
+  --ink:#1F2430;--ink-2:#4A5162;--ink-3:#7C8493;
+  --rule:#DED6C4;--rule-2:#BFB59D;
+  --sky-1:#26325C;--sky-2:#5C4A82;--sky-3:#A8567A;--sky-4:#D9695A;--sky-5:#E88B3C;--sky-6:#F3BE5C;
+  --night:#141C30;--night-2:#1D2740;
+  --blue:#3A56A8;--blue-soft:#E2E8F8;
+  --green:#2E7D4F;--green-soft:#DFF0E4;
+  --orange:#C1440E;--orange-lt:#DE6A34;--orange-soft:#FBE6DA;
+  --gold:#D9932A;--gold-soft:#FBEED2;
+  --poster:"Alfa Slab One",Rockwell,"Roboto Slab","Archivo Black",Georgia,serif;
+  --display:"Archivo","Helvetica Neue","Segoe UI",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:var(--blue);text-underline-offset:.18em}
+a:hover{color:var(--orange)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--night);padding:.5rem 1rem;font-family:var(--display);font-weight:700;z-index:10}
+.skip:focus{left:1rem;top:1rem}
+
+/* header band */
+.top{background:var(--night);color:#fff}
+.top .in{max-width:46rem;margin:0 auto;padding:1rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem 1rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none}
+.brand:hover{color:#fff}
+.brand svg{width:2.1rem;height:2.1rem;flex:none}
+.brand b{font-family:var(--poster);font-weight:400;font-size:1.25rem;letter-spacing:.01em}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+.top nav a{color:#E9E3D3;font-family:var(--display);font-size:.9rem;font-weight:600;text-decoration:none}
+.top nav a:hover,.top nav a[aria-current]{color:var(--sky-6)}
+.sunset{height:6px;background:linear-gradient(90deg,var(--sky-1),var(--sky-2),var(--sky-3),var(--sky-4),var(--sky-5),var(--sky-6))}
+
+/* document */
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin:0 0 .5rem}
+h1{font-family:var(--poster);font-weight:400;font-size:clamp(2rem,6vw,2.85rem);line-height:1.1;margin:0 0 .75rem;color:var(--night)}
+.dek{font-size:1.15rem;color:var(--ink-2);margin:0 0 1.25rem}
+.meta{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);margin:0 0 2rem;padding-bottom:1.25rem;border-bottom:2px solid var(--rule)}
+h2{font-family:var(--display);font-weight:700;font-size:1.4rem;line-height:1.25;margin:2.5rem 0 .75rem;color:var(--night);scroll-margin-top:1rem}
+h3{font-family:var(--display);font-weight:700;font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--ink)}
+p,ul,ol{margin:0 0 1rem}
+li{margin-bottom:.4rem}
+li::marker{color:var(--orange)}
+strong{font-weight:600}
+
+.short{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:0 10px 10px 0;padding:1.25rem 1.4rem;margin:0 0 2rem}
+.short h2{margin-top:0;font-size:1.15rem}
+.short ul{margin-bottom:0}
+
+.toc{background:var(--paper-2);border-radius:10px;padding:1rem 1.4rem;margin:0 0 2rem}
+.toc p{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:0 0 .4rem}
+.toc ol{margin:0;padding-left:1.2rem;columns:2 14rem;column-gap:2rem}
+.toc li{margin:0 0 .25rem;break-inside:avoid;font-family:var(--display);font-size:.95rem}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+
+.callout{background:var(--blue-soft);border-radius:10px;padding:1rem 1.25rem;margin:0 0 1rem}
+.callout.green{background:var(--green-soft)}
+.callout.orange{background:var(--orange-soft)}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+
+.tbl{overflow-x:auto;margin:0 0 1.25rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .7rem;border-bottom:1px solid var(--rule)}
+th{font-family:var(--display);font-size:.85rem;color:var(--ink-2);background:var(--paper-2)}
+
+/* fill-in placeholders: deliberately visible so nothing unconfirmed passes as fact */
+.fill{background:var(--gold-soft);border-bottom:2px dashed var(--gold);font-family:var(--mono);font-size:.88em;padding:0 .3em;border-radius:3px;color:var(--ink)}
+
+.idcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:1rem 1.25rem;margin:0 0 1rem}
+.idcard dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:0}
+.idcard dt{font-family:var(--display);font-weight:600;font-size:.9rem;color:var(--ink-2)}
+.idcard dd{margin:0}
+
+/* footer */
+.foot{background:var(--night);color:#C9C3B4;font-family:var(--display);font-size:.88rem}
+.foot .in{max-width:46rem;margin:0 auto;padding:1.75rem 1.25rem 2.25rem}
+.foot nav{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin:0 0 .9rem}
+.foot a{color:#E9E3D3;text-decoration:none}
+.foot a:hover,.foot a[aria-current]{color:var(--sky-6)}
+.foot p{margin:0}
+
+/* 404: a Texas highway exit sign */
+.lost{text-align:center;padding-top:3.5rem}
+.lost .sign{display:inline-block;background:var(--green);color:#fff;font-family:var(--display);font-weight:700;letter-spacing:.04em;border:4px solid #fff;outline:3px solid var(--green);border-radius:8px;padding:.9rem 1.6rem;margin:0 0 1.75rem;box-shadow:0 10px 24px rgba(20,28,48,.18)}
+.lost .sign small{display:block;font-family:var(--mono);font-weight:400;font-size:.75rem;opacity:.85;letter-spacing:.12em}
+.lost .sign span{display:block;font-size:1.5rem;line-height:1.2}
+.lost h1{margin-bottom:.5rem}
+.exits{list-style:none;padding:0;margin:2rem auto 0;max-width:30rem;text-align:left;display:grid;gap:.6rem}
+.exits li{margin:0}
+.exits a{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.85rem 1.1rem;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:600}
+.exits a:hover{border-color:var(--orange);color:var(--orange)}
+.exits a em{font-style:normal;font-family:var(--mono);font-size:.75rem;color:var(--ink-3);font-weight:400}
+
+@media print{
+  .top,.foot,.toc,.skip{display:none}
+  body{background:#fff;font-size:11pt}
+  main{max-width:none;padding:0}
+  a{color:inherit}
+}
